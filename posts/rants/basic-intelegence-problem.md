@@ -14,7 +14,7 @@ This question, more in the field of metaphysics than science, is a question I ha
 
 But recently, I have been thinking the same question in a different context, that of machine intelligence. Why do some people think some applications are smart? Why do more experienced programmers and computer scientists take a more skeptical view of the intelligence of computers than most people? And finally, what can I do to make my code act truly intelligently?
 
-I had my first insight in a Philosophy of Computation class. We read several papers by skeptics of AI. And in particular, one piqued my interest: "Psychologism and Behaviorism", by Ned Block, Section 2 ( [link](http://www.nyu.edu/gsas/dept/philo/faculty/block/papers/Psychologism.htm)). Block describes a hypothetical machine that a human programs to respond to every possible set of questions within a fixed amount of time with an appropriate answer. This is not physically possible in our universe for long time periods. But in theory this machine passes the Turing test even though it somehow doesn't seem intelligent. Rather the human programming it is the intelligent one. To, that begs the question: what about this machine makes it unintelligent? I tried to resolve this problem myself. 
+I had my first insight in a Philosophy of Computation class. We read several papers by skeptics of AI. And in particular, one piqued my interest: "Psychologism and Behaviorism", by Ned Block, Section 2 ( [link](http://www.nyu.edu/gsas/dept/philo/faculty/block/papers/Psychologism.htm)). Block describes a hypothetical machine that a human programs to respond to every possible set of questions within a fixed amount of time with an appropriate answer. This is not physically possible in our universe for long time periods. But in theory this machine passes the Turing test even though it somehow doesn't seem intelligent. Rather the human programming it is the intelligent one. To, that begs the question: what about this machine makes it unintelligent? I tried to resolve this problem myself.
 
 And what I discovered is that intelligence is simply making *good decisions quickly with limited information. Maybe obvious in hindsight, but stating it clearly has advantages.
 
@@ -75,7 +75,3 @@ I also think that this perspective offers insight into the deep philosophical qu
 As a person who has always strived to be smarter, this insight into intelligence also provides a framework for understanding why some people seem smarter than others. After all, our brains work approximately the same. So why are some people more naturally talented than others? Most of it is just that some people learned the skills better and earlier, even if they didn't realize it.
 
 But this doesn't seem to explain everything. I think that the rest of it is that people are emotionally inclined to certain skills. From a formalized learning perspective, this means that their cost function responds more rapidly and acutely to small deviations in performance, allowing faster learning. From a behavioral perspective, this means that one's emotions ride a roller-coaster based on how well they are doing at the moment--in other words, they love what they do....
-
-### Next up!
-
-Next up on this line of posts is a long philosophical rant about connectionism and how it applies to machine learning approaches.
