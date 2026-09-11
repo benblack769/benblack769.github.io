@@ -225,4 +225,4 @@ This context guard can redirect the global logger or stdout to a file just for t
 
 ## Current status
 
-This project is currently awaiting final approval for an open-source release. Code link and full-code examples/documentation are awaiting this release.
+This project has been approved for open source and is avaliable on github at https://www.github.com/Techcyte/pipeline-lib
