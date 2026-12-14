@@ -1,6 +1,6 @@
 ---
 title: Optimizing OpenSeadragon
-under_construction: true
+under_construction: false
 excerpt: "An engineering team's adventurous journey to fight the dragons of complexity and ascent to the peaks of performance."
 comments: false
 share: false
